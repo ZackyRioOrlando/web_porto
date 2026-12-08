@@ -302,7 +302,7 @@ function App() {
         <div className="about-container">
           {/* Left Content */}
           <div className="about-content">
-            <p className="section-label">GET TO KNOW ME</p>
+            <p className="section-label">Tentang Saya</p>
 
             <h2>
               About <span>Me.</span>
@@ -499,7 +499,7 @@ function App() {
             <p className="section-label">PROYEK PILIHAN SAYA</p>
 
             <h2>
-              Proyek <span>Unggulan.</span>
+              Featured<span>Projects.</span>
             </h2>
 
             <p>
